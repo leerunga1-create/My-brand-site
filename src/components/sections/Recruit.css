@@ -1,0 +1,215 @@
+/* 인재채용 배너 */
+
+.recruit {
+    position: relative;
+
+    width: 100%;
+    height: clamp(320px, 24vw, 460px);
+
+    background-color: #4b4b43;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+
+    color: #fff;
+}
+
+/* 배경 이미지 어둡게 처리 */
+
+.recruit .recruit-overlay {
+    position: absolute;
+    inset: 0;
+
+    background-color: rgba(0, 0, 0, 0.4);
+
+    pointer-events: none;
+}
+
+/* 내부 콘텐츠 영역 */
+
+.recruit .inner {
+    position: relative;
+    z-index: 1;
+
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 텍스트 전체 */
+
+.recruit .recruit-content {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+/* 영어 상단 문구 */
+
+.recruit .recruit-eyebrow {
+    font-family: var(--font-serif, 'Times New Roman', serif);
+
+    font-size: clamp(20px, 2vw, 38px);
+    font-weight: 400;
+    letter-spacing: 0.22em;
+
+    color: #fff;
+
+    margin-bottom: 20px;
+}
+
+/* 메인 제목 */
+
+.recruit h2 {
+    font-size: clamp(24px, 2.5vw, 48px);
+    font-weight: 600;
+    line-height: 1.4;
+
+    color: #fff;
+    word-break: keep-all;
+
+    margin-bottom: 20px;
+}
+
+/* 설명 */
+
+.recruit .recruit-desc {
+    font-size: clamp(12px, 1vw, 18px);
+    font-weight: 400;
+    line-height: 1.7;
+
+    color: rgba(255, 255, 255, 0.9);
+
+    word-break: keep-all;
+
+    margin-bottom: 35px;
+}
+
+/* 버튼 영역 */
+
+.recruit .recruit-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 24px;
+}
+
+/* 공통 버튼 */
+
+.recruit .recruit-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 195px;
+    padding: 16px 30px;
+
+    border: 1px solid #fff;
+    border-radius: 50px;
+
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition:
+        background-color 0.3s,
+        color 0.3s;
+}
+
+/* 흰색 버튼 */
+
+.recruit .recruit-button.primary {
+    background-color: #fff;
+    color: #222;
+}
+
+.recruit .recruit-button.primary:hover {
+    background-color: transparent;
+    color: #fff;
+}
+
+/* 투명 버튼 */
+
+.recruit .recruit-button.secondary {
+    background-color: transparent;
+    color: #fff;
+}
+
+.recruit .recruit-button.secondary:hover {
+    background-color: #fff;
+    color: #222;
+}
+
+/* 태블릿 */
+
+@media (max-width: 1024px) {
+
+    .recruit {
+        height: 340px;
+    }
+
+    .recruit .recruit-eyebrow {
+        margin-bottom: 15px;
+    }
+
+    .recruit h2 {
+        margin-bottom: 15px;
+    }
+
+    .recruit .recruit-desc {
+        margin-bottom: 25px;
+    }
+
+    .recruit .recruit-button {
+        min-width: 150px;
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+}
+
+/* 모바일 */
+
+@media (max-width: 600px) {
+
+    .recruit {
+        height: 360px;
+    }
+
+    .recruit .inner {
+        width: 90%;
+    }
+
+    .recruit .recruit-eyebrow {
+        font-size: 18px;
+        letter-spacing: 0.15em;
+    }
+
+    .recruit h2 {
+        max-width: 320px;
+        font-size: 26px;
+    }
+
+    .recruit .recruit-desc {
+        max-width: 300px;
+        font-size: 13px;
+    }
+
+    .recruit .recruit-buttons {
+        gap: 10px;
+    }
+
+    .recruit .recruit-button {
+        min-width: 125px;
+        padding: 12px 18px;
+        font-size: 12px;
+    }
+}
