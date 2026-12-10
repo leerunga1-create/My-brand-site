@@ -1,0 +1,172 @@
+{
+    "common": {
+        "prev": "Previous slide",
+        "next": "Next slide",
+        "pause": "Pause",
+        "play": "Play"
+    },
+    "header": {
+        "menus": [
+            "About Us",
+            "yido Pottery",
+            "yido Cheongdom",
+            "Projects",
+            "Careers",
+            "Custom Tiles"
+        ]
+    },
+    "hero": {
+        "slides": [
+            {
+                "eyebrow": "Timeless Elegance",
+                "title": [
+                    "Perpetual Dignity"
+                ],
+                "desc": "Art ceramics shaped by refined design and unwavering craftsmanship, opening new possibilities in everyday life."
+            },
+            {
+                "eyebrow": "Art in Everyday Life",
+                "title": [
+                    "Art in Everyday Life"
+                ],
+                "desc": "Bringing exceptional value to everyday moments through the natural beauty of clay and delicate craftsmanship."
+            },
+            {
+                "eyebrow": "Beauty Beyond Time",
+                "title": [
+                    "Timeless Beauty"
+                ],
+                "desc": "Discover enduring beauty that transcends time, embodying the distinctive sensibility and philosophy of yido."
+            }
+        ]
+    },
+    "about": {
+        "title": "Transforming Moments of Clay into Everyday Value",
+        "button": "Learn More →",
+        "desc": [
+            "yido reinterprets the timeless value of traditional ceramics through a contemporary perspective, creating a ceramic lifestyle that naturally becomes part of everyday life.",
+            "Inspired by nature and supported by years of craftsmanship, yido presents ceramics ranging from tableware to living objects, combining enduring beauty with everyday functionality."
+        ],
+        "stats": [
+            {
+                "num": 36,
+                "unit": "Years",
+                "label": "Brand Heritage"
+            },
+            {
+                "num": 9400,
+                "unit": "",
+                "label": "Total Visitors"
+            },
+            {
+                "num": 7,
+                "unit": "Countries",
+                "label": "Global Presence"
+            },
+            {
+                "num": 1300,
+                "unit": "× ₩100M",
+                "label": "Cumulative Sales"
+            }
+        ]
+    },
+    "business": {
+        "title": "yido pottery",
+        "linkText": "Explore yido Collections",
+        "items": [
+            {
+                "name": "Yunseul",
+                "enName": "Yunseul Line",
+                "desc": "Inspired by shimmering light on water, this collection captures the subtle and natural beauty of everyday moments."
+            },
+            {
+                "name": "On-yu",
+                "enName": "On-yu Line",
+                "desc": "Expressing a deep sense of warmth through the natural texture of clay and gentle, comforting tones."
+            },
+            {
+                "name": "Yul",
+                "enName": "Yul Line",
+                "desc": "Refined forms and graceful natural lines bring a sense of balance and tranquility to everyday living."
+            },
+            {
+                "name": "Cheongyeon",
+                "enName": "Cheongyeon Line",
+                "desc": "Capturing the quiet beauty of nature through clear, rich colors and understated elegance."
+            },
+            {
+                "name": "Cornet",
+                "enName": "Cornet Line",
+                "desc": "Minimal forms and sophisticated colors create a refined contemporary table setting."
+            }
+        ]
+    },
+    "sustain": {
+        "title": "yido CHEONGDOM",
+        "linkText": "Discover yido Cheongdom",
+        "items": [
+            "The Space of yido Cheongdom",
+            "Premium Ceramic Collections",
+            "Refined Tableware",
+            "Premium Everyday Living"
+        ],
+        "goTo": "Go to slide {{num}}"
+    },
+    "projects": {
+        "title": "yido Project",
+        "linkText": "Explore yido Projects",
+        "button": "View Details →",
+        "items": [
+            {
+                "name": "Custom Made",
+                "meta": "CUSTOM MADE",
+                "title": "Ceramics, Made Uniquely Yours",
+                "desc": "Discover yido's bespoke ceramic service, where shapes, colors, and fine details are tailored to your preferences to create truly one-of-a-kind pieces."
+            },
+            {
+                "name": "yido Cheongdom",
+                "meta": "YIDO CHEONGDOM",
+                "title": "Premium Store",
+                "desc": "Discover yido's signature space, where you can explore and experience a diverse collection of ceramic artworks and refined tableware."
+            }
+        ]
+    },
+    "recruit": {
+        "eyebrow": "TOGETHER WITH YIDO",
+        "title": "Rooted in Clay, Shaping Tomorrow Together",
+        "desc": "Join yido on a journey to bring greater beauty and meaning to everyday life.",
+        "careers": "Careers →",
+        "contact": "Partnership Inquiries →"
+    },
+    "news": {
+        "title": "custom made",
+        "linkText": "Explore Custom Made",
+        "desc": "Through yido's distinctive customization techniques, we create tailored ceramic solutions that elevate spaces and meet the unique needs of our clients.",
+        "types": {
+            "press": "Logo Customization",
+            "video": "Color Customization",
+            "magazine": "Full Customization",
+            "gift": "Special Occasion Gifts"
+        }
+    },
+    "footer": {
+        "menus": [
+            "About Us",
+            "yido Pottery",
+            "yido Cheongdom",
+            "Projects",
+            "Careers",
+            "Custom Tiles"
+        ],
+        "familySites": [
+            "yido Pottery",
+            "yido Cheongdom",
+            "yido Ceramic Studio",
+            "yido Studio Atelier"
+        ],
+        "address": "YIDO CERAMICS Co., Ltd.",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Use",
+        "copy": "© Copyright 2013 YIDO CERAMICS Co., Ltd. All rights reserved."
+    }
+}

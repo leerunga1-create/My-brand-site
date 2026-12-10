@@ -1,0 +1,193 @@
+/* 헤더 전체 */
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.header .inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 79%;
+    max-width: 1520px;
+    height: 90px;
+}
+
+/* 로고 */
+
+.header .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #302824;
+}
+
+/* 도자기 SVG 아이콘 */
+
+.logo .logo-icon {
+    display: block;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+}
+
+/* 로고 텍스트 */
+
+.logo .logo-text {
+    font-family: 'Times New Roman', serif;
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 7px;
+    line-height: 1;
+}
+
+/* 메뉴 */
+
+.header .nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.header .gnb {
+    display: flex;
+    align-items: center;
+    gap: clamp(18px, 2vw, 38px);
+}
+
+.header .gnb a {
+    position: relative;
+    display: block;
+
+    font-size: clamp(12px, 0.85vw, 16px);
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+/* 메뉴 호버 밑줄 효과 */
+
+.header .gnb a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+
+    width: 0;
+    height: 1px;
+    background-color: #222;
+
+    transition: width 0.3s;
+}
+
+.header .gnb a:hover::after {
+    width: 100%;
+}
+
+/* 언어 변경 */
+
+.header .lang {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    font-size: 11px;
+    color: #777;
+}
+
+.header .lang button.active {
+    color: #222;
+    font-weight: 700;
+}
+
+/* 모바일 햄버거 메뉴 */
+
+.menu-toggle {
+    display: none;
+    width: 28px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 1px;
+    margin: 6px 0;
+    background-color: #222;
+}
+
+/* 태블릿 반응형 */
+
+@media (max-width: 1100px) {
+    .header .inner {
+        width: 90%;
+        height: 75px;
+    }
+
+    .header .nav {
+        gap: 18px;
+    }
+
+    .header .gnb {
+        gap: 18px;
+    }
+}
+
+/* 모바일 반응형 */
+
+@media (max-width: 850px) {
+    .header .inner {
+        height: 65px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .header .nav {
+        display: none;
+        position: absolute;
+
+        top: 65px;
+        left: 0;
+        right: 0;
+
+        padding: 30px 5%;
+        background-color: #fff;
+    }
+
+    .header .nav.open {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header .gnb {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+
+    .header .gnb a {
+        font-size: 15px;
+    }
+
+    /* 모바일 로고 */
+
+    .header .logo {
+        gap: 8px;
+    }
+
+    .logo .logo-icon {
+        width: 26px;
+        height: 26px;
+    }
+
+    .logo .logo-text {
+        font-size: 24px;
+        letter-spacing: 5px;
+    }
+}

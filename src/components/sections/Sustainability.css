@@ -1,0 +1,206 @@
+/* 이도 청담 섹션 */
+
+.sustainability {
+    background-color: #fff;
+
+    padding: 110px 0 100px;
+    overflow: hidden;
+}
+
+/* 섹션 제목 */
+
+.sustainability .section-title {
+    margin-bottom: 45px;
+}
+
+/* 이미지 목록 */
+
+.sustainability .cheongdam-list {
+    display: flex;
+    gap: 16px;
+
+    margin-left: max(
+        12.5%,
+        calc((100% - var(--inner-width)) / 2)
+    );
+
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    scroll-snap-type: x proximity;
+}
+
+.sustainability .cheongdam-list::-webkit-scrollbar {
+    display: none;
+}
+
+/* 개별 이미지 카드 */
+
+.sustainability .cheongdam-card {
+    position: relative;
+
+    flex: 0 0 clamp(300px, 26vw, 500px);
+
+    aspect-ratio: 1.2 / 1;
+
+    padding: 0;
+    border: none;
+    background-color: #ddd;
+
+    overflow: hidden;
+    cursor: pointer;
+
+    scroll-snap-align: start;
+}
+
+/* 이미지 */
+
+.sustainability .cheongdam-card img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.7s ease;
+}
+
+/* 이미지 위 어두운 배경 */
+
+.sustainability .cheongdam-card::after {
+    content: '';
+
+    position: absolute;
+    inset: 0;
+
+    background-color: rgba(0, 0, 0, 0.45);
+
+    opacity: 0;
+    transition: opacity 0.4s ease;
+
+    pointer-events: none;
+}
+
+/* 활성화된 카드 */
+
+.sustainability .cheongdam-card.active::after {
+    opacity: 1;
+}
+
+.sustainability .cheongdam-card.active img {
+    transform: scale(1.04);
+}
+
+/* 중앙 텍스트 */
+
+.sustainability .cheongdam-content {
+    position: absolute;
+    inset: 0;
+
+    z-index: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    color: #fff;
+    text-align: center;
+
+    opacity: 0;
+    transform: translateY(15px);
+
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease;
+
+    pointer-events: none;
+}
+
+/* 활성화된 카드의 텍스트 */
+
+.sustainability .cheongdam-card.active .cheongdam-content {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 영어 이름 */
+
+.sustainability .cheongdam-content p {
+    font-family: var(--font-serif);
+    font-size: clamp(13px, 1.1vw, 21px);
+    font-weight: 400;
+}
+
+/* 한글 이름 */
+
+.sustainability .cheongdam-content h3 {
+    font-size: clamp(24px, 2vw, 38px);
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+/* 텍스트 아래 구분선 */
+
+.sustainability .cheongdam-line {
+    width: 30px;
+    height: 1px;
+
+    background-color: #fff;
+    margin-top: 18px;
+}
+
+/* 태블릿 */
+
+@media (max-width: 1024px) {
+    .sustainability {
+        padding: 70px 0;
+    }
+
+    .sustainability .section-title {
+        margin-bottom: 30px;
+    }
+
+    .sustainability .cheongdam-list {
+        margin-left: 7%;
+        gap: 12px;
+    }
+
+    .sustainability .cheongdam-card {
+        flex-basis: 36vw;
+    }
+}
+
+/* 모바일 */
+
+@media (max-width: 600px) {
+    .sustainability {
+        padding: 45px 0;
+    }
+
+    .sustainability .cheongdam-list {
+        margin-left: 5%;
+        padding-right: 5%;
+
+        gap: 10px;
+    }
+
+    .sustainability .cheongdam-card {
+        flex-basis: 78vw;
+        aspect-ratio: 1.2 / 1;
+    }
+
+    .sustainability .cheongdam-content h3 {
+        font-size: 26px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sustainability .cheongdam-card img,
+    .sustainability .cheongdam-card::after,
+    .sustainability .cheongdam-content {
+        transition: none;
+    }
+}

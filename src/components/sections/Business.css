@@ -1,0 +1,213 @@
+/* 이도 포터리 섹션 */
+
+.business {
+    background-color: #eaeaea;
+    padding: 110px 0 95px;
+}
+
+/* 섹션 제목 */
+
+.business .section-title {
+    margin-bottom: 45px;
+}
+
+/* 이미지 목록 */
+
+.business .pottery-list {
+    display: flex;
+    gap: 16px;
+
+    width: 100%;
+    height: clamp(320px, 30.2vw, 580px);
+}
+
+/* 개별 이미지 카드 */
+
+.business .pottery-card {
+    position: relative;
+
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+
+    padding: 0;
+    border: none;
+    background: #d5d0ca;
+
+    overflow: hidden;
+    cursor: pointer;
+
+    transition: flex 0.6s ease;
+}
+
+/* 활성화된 이미지 */
+
+.business .pottery-card.active {
+    flex: 2.5;
+}
+
+/* 이미지 */
+
+.business .pottery-card img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.7s ease;
+}
+
+.business .pottery-card.active img {
+    transform: scale(1.03);
+}
+
+/* 이미지 하단 그라데이션 */
+
+.business .pottery-card::after {
+    content: '';
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.55),
+        transparent 45%
+    );
+
+    pointer-events: none;
+}
+
+/* 이미지 위 텍스트 */
+
+.business .pottery-content {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    left: 20px;
+
+    z-index: 1;
+
+    color: #fff;
+    text-align: right;
+}
+
+/* 영어 이름 */
+
+.business .pottery-en {
+    font-family: var(--font-serif);
+    font-size: clamp(11px, 0.9vw, 17px);
+    font-weight: 400;
+
+    white-space: nowrap;
+}
+
+/* 한글 이름 */
+
+.business .pottery-content h3 {
+    font-size: clamp(14px, 1.2vw, 23px);
+    font-weight: 500;
+    line-height: 1.4;
+
+    margin-top: 3px;
+}
+
+/* 소개 문구 */
+
+.business .pottery-desc {
+    max-height: 0;
+
+    font-size: clamp(10px, 0.8vw, 15px);
+    line-height: 1.6;
+
+    opacity: 0;
+    overflow: hidden;
+
+    transition:
+        opacity 0.3s,
+        max-height 0.4s,
+        margin-top 0.4s;
+}
+
+/* 활성화된 카드만 설명 표시 */
+
+.business .pottery-card.active .pottery-desc {
+    max-height: 100px;
+    margin-top: 8px;
+    opacity: 1;
+}
+
+/* 태블릿 */
+
+@media (max-width: 1024px) {
+    .business {
+        padding: 70px 0;
+    }
+
+    .business .section-title {
+        margin-bottom: 30px;
+    }
+
+    .business .pottery-list {
+        height: 380px;
+        gap: 10px;
+    }
+
+    .business .pottery-content {
+        right: 12px;
+        bottom: 15px;
+        left: 12px;
+    }
+}
+
+/* 모바일 */
+
+@media (max-width: 600px) {
+    .business {
+        padding: 45px 0;
+    }
+
+    .business .pottery-list {
+        flex-direction: column;
+        height: 720px;
+        gap: 10px;
+    }
+
+    .business .pottery-card {
+        width: 100%;
+        min-height: 0;
+    }
+
+    .business .pottery-card.active {
+        flex: 3;
+    }
+
+    .business .pottery-content {
+        right: 15px;
+        bottom: 12px;
+    }
+
+    .business .pottery-en {
+        font-size: 13px;
+    }
+
+    .business .pottery-content h3 {
+        font-size: 17px;
+    }
+
+    .business .pottery-desc {
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .business .pottery-card,
+    .business .pottery-card img,
+    .business .pottery-desc {
+        transition: none;
+    }
+}

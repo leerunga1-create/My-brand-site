@@ -1,0 +1,146 @@
+.about {
+    background-color: #fff;
+    padding: 55px 0 65px;
+}
+
+/* 섹션 제목 */
+
+.about .section-title {
+    margin-bottom: 35px;
+}
+
+/* 좌우 콘텐츠 */
+
+.about .top {
+    display: grid;
+    grid-template-columns: 1fr 0.6fr;
+    gap: 60px;
+}
+
+/* 왼쪽 소개 문구 */
+
+.about .intro h3 {
+    font-size: clamp(20px, 1.65vw, 32px);
+    font-weight: 600;
+    line-height: 1.4;
+
+    letter-spacing: -0.8px;
+    color: #263830;
+
+    margin-bottom: 40px;
+}
+
+.about .intro h3 span {
+    display: block;
+}
+
+/* 오른쪽 설명 */
+
+.about .desc {
+    font-size: clamp(12px, 0.95vw, 17px);
+    font-weight: 300;
+    line-height: 1.9;
+
+    color: #777;
+}
+
+.about .desc p + p {
+    margin-top: 20px;
+}
+
+/* 숫자 통계 */
+
+.about .stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 24px;
+    margin-top: 95px;
+}
+
+.about .stats li {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+.about .stat-value {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.about .stats strong {
+    font-size: clamp(30px, 2.8vw, 54px);
+    font-weight: 700;
+
+    color: var(--point);
+    line-height: 1.3;
+
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -1px;
+}
+
+.about .stats .unit {
+    font-size: clamp(12px, 0.95vw, 16px);
+    color: #444;
+}
+
+.about .stats .label {
+    display: block;
+
+    margin-top: 5px;
+
+    font-size: 12px;
+    font-weight: 300;
+    color: #777;
+}
+
+/* 태블릿 */
+
+@media (max-width: 1024px) {
+    .about .top {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .about .stats {
+        margin-top: 65px;
+        gap: 15px;
+    }
+
+    .about .intro h3 {
+        margin-bottom: 25px;
+    }
+}
+
+/* 모바일 */
+
+@media (max-width: 600px) {
+    .about {
+        padding: 40px 0;
+    }
+
+    .about .top {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about .intro h3 {
+        font-size: 23px;
+    }
+
+    .about .desc {
+        font-size: 14px;
+    }
+
+    .about .stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 20px;
+
+        margin-top: 45px;
+    }
+
+    .about .stats strong {
+        font-size: 34px;
+    }
+}
