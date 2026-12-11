@@ -146,7 +146,9 @@
             "press": "로고 커스텀",
             "video": "색상 커스텀",
             "magazine": "풀 커스텀",
-            "gift": "답례품"
+            "gift": "답례품",
+            "supply": "납품",
+            "corporate": "기업 선물"
         }
     },
     "footer": {
@@ -164,7 +166,8 @@
             "이도 세라믹 스튜디오",
             "이도 스튜디오 아뜰리에"
         ],
-        "address": "(주)이도도자기",
+        "address": "(주) 이도도자기   대표이사 : 김영근    본사 : 경기도 여주시 북내면 가정 1길 62",
+        "tel": "Tel : 02-722-0756   Fax : 031-881-2545   E-mail : yido@yido.kr ",
         "privacy": "개인정보처리방침",
         "terms": "이용약관",
         "copy": "© Copyright 2013 (주)이도도자기. All rights reserved."

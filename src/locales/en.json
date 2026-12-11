@@ -146,7 +146,9 @@
             "press": "Logo Customization",
             "video": "Color Customization",
             "magazine": "Full Customization",
-            "gift": "Special Occasion Gifts"
+            "gift": "Special Occasion Gifts",
+            "supply": "Ceramic Supply",
+            "corporate": "Corporate Gifts"
         }
     },
     "footer": {
@@ -165,6 +167,7 @@
             "yido Studio Atelier"
         ],
         "address": "YIDO CERAMICS Co., Ltd.",
+        "tel": "Tel : 02-722-0756   Fax : 031-881-2545   E-mail : yido@yido.kr ",
         "privacy": "Privacy Policy",
         "terms": "Terms of Use",
         "copy": "© Copyright 2013 YIDO CERAMICS Co., Ltd. All rights reserved."

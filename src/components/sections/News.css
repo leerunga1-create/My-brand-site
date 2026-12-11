@@ -1,0 +1,341 @@
+.news {
+    width: 100%;
+    padding: 100px 0;
+    background-color: #fff;
+    overflow: hidden;
+
+    --news-content-width: min(75vw, 1440px);
+    --news-side-space: calc((100% - var(--news-content-width)) / 2);
+    --news-gap: clamp(16px, 1.8vw, 36px);
+    position: relative;
+    --news-card-width: calc((var(--news-content-width) - var(--news-gap) * 3) / 4);
+}
+
+/* =========================
+   제목 영역
+========================= */
+
+.news .inner {
+    width: var(--news-content-width);
+    margin: 0 auto;
+}
+
+.news .section-title {
+    margin-bottom: 12px;
+}
+
+/* 설명 및 버튼 */
+
+.news-description {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.news-description p {
+    margin: 0;
+
+    font-size: clamp(12px, 0.9vw, 16px);
+    line-height: 1.7;
+    font-weight: 400;
+
+    color: #888;
+    word-break: keep-all;
+}
+
+/* =========================
+   슬라이드 버튼
+========================= */
+
+.news-slide-buttons {
+    position: absolute;
+    top: calc(100% - 100px - var(--news-card-width) / 0.82 / 2);
+    left: 3%;
+    right: 3%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    transform: translateY(-50%);
+    z-index: 10;
+
+    pointer-events: none;
+}
+
+
+.news-slide-buttons button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    border: 1px solid #aaa;
+    border-radius: 50%;
+
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+
+    font-size: 26px;
+    cursor: pointer;
+
+    pointer-events: auto;
+
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.news-slide-buttons button:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+.news-slide-buttons button:hover {
+    background-color: #333;
+    border-color: #333;
+    color: #fff;
+}
+
+/* =========================
+   슬라이드 바깥 영역
+========================= */
+
+.news .news-slide-viewport {
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    cursor: grab;
+    user-select: none;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    overscroll-behavior-x: contain;
+}
+
+/* 스크롤바 숨기기 */
+
+.news .news-slide-viewport::-webkit-scrollbar {
+    display: none;
+}
+
+/* 드래그 중 */
+
+.news .news-slide-viewport.dragging {
+    cursor: grabbing;
+    scroll-behavior: auto;
+}
+
+/* =========================
+   카드 전체 목록
+========================= */
+
+.news .news-slide-track {
+    display: flex;
+
+    /* 반드시 한 줄로 배치 */
+    flex-direction: row;
+    flex-wrap: nowrap;
+
+    align-items: stretch;
+
+    /* 카드 전체 너비만큼 확장 */
+    width: max-content;
+
+    gap: var(--news-gap);
+
+    padding-left: var(--news-side-space);
+    padding-right: var(--news-side-space);
+
+    box-sizing: border-box;
+}
+
+/* =========================
+   개별 카드
+========================= */
+
+.news .news-slide-card {
+    position: relative;
+
+    /* 카드 크기 고정 */
+    flex: 0 0 auto;
+
+    width: calc((var(--news-content-width) - var(--news-gap) * 3) / 4);
+
+    aspect-ratio: 0.82;
+
+    margin: 0;
+    padding: 0;
+
+    background-color: #eee;
+    overflow: hidden;
+}
+
+/* 카드 이미지 */
+
+.news .news-slide-card img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    pointer-events: none;
+
+    transition: transform 0.6s ease;
+}
+
+/* 마우스 올렸을 때 확대 */
+
+.news .news-slide-viewport:not(.dragging) .news-slide-card:hover img {
+    transform: scale(1.05);
+}
+
+/* =========================
+   카드 텍스트
+========================= */
+
+.news-slide-content {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    padding: 20px;
+
+    z-index: 1;
+    pointer-events: none;
+}
+
+.news-slide-content h3 {
+    margin: 0;
+
+    font-size: clamp(13px, 1vw, 18px);
+    font-weight: 500;
+    line-height: 1.5;
+
+    color: #333;
+}
+
+/* 어두운 배경의 기업 선물 카드 */
+
+.news-slide-card:last-child .news-slide-content h3 {
+    color: #fff;
+}
+
+/* =========================
+   태블릿
+========================= */
+
+@media (max-width: 1024px) {
+
+    .news {
+        padding: 70px 0;
+
+        --news-content-width: 90vw;
+        --news-gap: 16px;
+    }
+
+    .news .news-slide-card {
+        width: calc((var(--news-content-width) - var(--news-gap) * 2) / 3);
+    }
+
+    .news-description {
+        margin-bottom: 30px;
+    }
+
+    .news-slide-content {
+        padding: 14px;
+    }
+}
+
+/* =========================
+   모바일
+========================= */
+
+@media (max-width: 600px) {
+
+    .news {
+        padding: 50px 0;
+
+        --news-gap: 12px;
+    }
+
+    .news .news-slide-card {
+        width: 43vw;
+    }
+
+    .news-description {
+        align-items: flex-end;
+        margin-bottom: 25px;
+    }
+
+    .news-description p {
+        font-size: 12px;
+    }
+
+    .news-slide-buttons {
+        gap: 6px;
+    }
+
+    .news-slide-buttons button {
+        width: 30px;
+        height: 30px;
+        font-size: 20px;
+    }
+
+    .news-slide-content {
+        padding: 12px;
+    }
+
+    .news-slide-content h3 {
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .news .news-slide-card img {
+        transition: none;
+    }
+}
+
+
+@media (max-width: 1024px) {
+    .news {
+        --news-card-width: calc((var(--news-content-width) - var(--news-gap) * 2) / 3);
+    }
+
+    .news-slide-buttons {
+        top: calc(100% - 70px - var(--news-card-width) / 0.82 / 2);
+        left: 1%;
+        right: 1%;
+    }
+}
+
+@media (max-width: 600px) {
+    .news {
+        --news-card-width: 43vw;
+    }
+
+    .news-slide-buttons {
+        top: calc(100% - 50px - var(--news-card-width) / 0.82 / 2);
+    }
+
+    .news-slide-buttons button {
+        width: 30px;
+        height: 30px;
+        font-size: 20px;
+    }
+}

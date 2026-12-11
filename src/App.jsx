@@ -8,8 +8,8 @@ import Business from './components/sections/Business'
 import Sustainability from './components/sections/Sustainability'
 import Projects from './components/sections/Projects'
 import Recruit from './components/sections/Recruit'
-// import News from './components/sections/News'
-// import Footer from './components/layout/Footer'
+import News from './components/sections/News'
+import Footer from './components/layout/Footer'
 
 function App() {
   return (
@@ -23,10 +23,10 @@ function App() {
         <Sustainability />
         <Projects />
         <Recruit />
-        {/* <News /> */}
+        <News />
       </main>
 
-      {/* <Footer /> */}
+      <Footer />
     </>
   )
 }
